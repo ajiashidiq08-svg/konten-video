@@ -11,8 +11,8 @@ Sudah tayang:
 - [x] Kenalan 3 jenis obeng | Sekrup sampe dol? | Nomor 3 sering dikira obeng plus
 
 Antrean:
-- [ ] 3 jenis mata bor (kayu, besi, beton) | Mata bor patah di tembok? | Bedanya kelihatan dari ujungnya
-- [ ] 3 jenis fisher/angkur dinding | Rak jatuh padahal udah dibor | Angkur nomor 3 buat beban paling berat
+- [x] 3 jenis mata bor (kayu, besi, beton) | Mata bor patah di tembok? | Bedanya kelihatan dari ujungnya
+- [x] 3 jenis fisher/angkur dinding | Rak jatuh padahal udah dibor | Angkur nomor 3 buat beban paling berat
 - [ ] Paku biasa vs paku beton vs paku tembak | Paku bengkok terus? | Yang mana buat dinding bata
 - [ ] 3 jenis tang (kombinasi, lancip, potong) | Satu tang buat semua? Salah | Tang nomor 3 paling sering salah pakai
 - [ ] Kunci pas vs ring vs kunci inggris | Mur jadi bulat gara-gara ini | Kunci yang paling aman buat mur keras
@@ -52,7 +52,7 @@ Antrean:
 - [ ] Steker biasa vs steker arde | Kesetrum pegang mesin cuci | Kaki ketiga di colokan buat apa
 - [ ] Multimeter: 3 fungsi dasar | Alat ini bisa cek baterai & kabel putus | Setelan yang bikin multimeter rusak
 - [ ] Solder: pilih watt yang pas | Timah gak nempel? | Ujung solder yang harus dibersihin
-- [ ] Rel gorden: jenis & beban | Gorden jatuh sama relnya | Angkur yang pas buat rel
+- [x] Rel gorden: jenis & beban | Gorden jatuh sama relnya | Angkur yang pas buat rel
 - [ ] Mitos atau fakta: WD-40 buat semua | Semprot ini ke gembok? | Kenapa bukan pelumas jangka panjang
 
 ## Melek Emas (YouTube Shorts) — seri edukasi emas
