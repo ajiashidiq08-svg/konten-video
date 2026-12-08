@@ -17,14 +17,14 @@ Pemilik: Aji (CEO, approve). Pelaksana: Claude (riset, naskah, video, jadwal).
 
 | Akun | Frekuensi | Hari | Jam WIB |
 |---|---|---|---|
-| IG Reels @cekalatdulu | 4x/minggu | Sen, Rab, Jum, Min | 19.00 |
-| TikTok @cekalatdulu | 4x/minggu (video sama dengan IG) | Sen, Rab, Jum, Min | 19.50 |
+| IG Reels @cekalatdulu | 3x/minggu, berseri | Sel, Kam, Min | 19.00 |
+| TikTok @cekalatdulu | 3x/minggu (video sama dengan IG) | Sel, Kam, Min | 19.50 |
 | YouTube Shorts Melek Emas | 2x/minggu | Jum 16.00, Sab 17.00 | lihat kolom hari |
 
-Satu video alat dipakai untuk IG dan TikTok sekaligus. Total produksi: 4 video alat + 2 video emas per minggu.
+Satu video alat dipakai untuk IG dan TikTok sekaligus. Total produksi: 3 video alat + 2 video emas per minggu. Video alat dibuat berseri: tiap video ditutup dengan bocoran topik berikutnya.
 
-Kredit ElevenLabs paket gratis (10.000/bulan, ~1.200 per video dengan 2 versi suara) hanya cukup ~2 video bersuara per minggu.
-Selama masih gratis: 1 video alat + 1 video emas pakai voice over; sisanya versi "teks + efek suara" tanpa voice over.
+Hemat kredit ElevenLabs: generate 1 versi suara saja (generations_count 1), ~600 kredit per video.
+Paket gratis tidak punya lisensi komersial: sebelum akun dimonetisasi, pakai paket Starter (30.000 kredit/bulan) atau ganti ke suara Aji sendiri.
 
 ## Alur mingguan
 
