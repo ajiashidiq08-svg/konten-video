@@ -43,3 +43,10 @@ Paket gratis tidak punya lisensi komersial: sebelum akun dimonetisasi, pakai pak
 - Konten emas: edukasi, bukan ajakan beli/jual, tidak ada janji untung, cantumkan disclaimer.
 - Tanpa backsound di IG/TikTok (keputusan Aji); voice over + efek suara saja.
 - Gaya visual: latar #141414, kuning #FFC400 (alat) / emas #F2C14E (emas), font Poppins, garis progres di atas.
+
+## Sistem Batch (biar penonton gak bosan)
+- **Batch 1: "Kenalan Alat"** (gaya sekarang: latar gelap, kuning #FFC400, 3 poin, kartu ringkasan, CTA "video berikutnya"). Target 30–50 video IG/TikTok.
+- Penghitung batch 1: 4 video (Alat 00 bor, 02 obeng, 03 mata bor, 04 fisher). Update angka ini tiap upload.
+- Di dalam batch tetap ada variasi kecil tiap minggu: ganti tipe hook (pertanyaan / salah kaprah / angka), urutan scene, ilustrasi hook baru, warna aksen per seri.
+- Saat batch 1 mencapai ±30 video, usulkan 2–3 gaya batch 2 ke Aji (contoh: "Mitos vs Fakta", "Salah vs Benar" split-screen, "Tebak Alatnya" kuis, palet warna baru). Ganti gaya hanya setelah Aji pilih.
+- Engine seri: tools/seri.py (builder umum) + tools/seri3.py (contoh pemakaian).
