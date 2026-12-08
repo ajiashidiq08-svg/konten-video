@@ -1,0 +1,45 @@
+# Panduan Produksi Mingguan
+
+Pemilik: Aji (CEO, approve). Pelaksana: Claude (riset, naskah, video, jadwal).
+
+## Akun dan ID
+
+- Buffer organization "My organization": `6b17d03bc4394da227646cff`
+- Instagram @cekalatdulu: channel `6b1851c05ead0a865d5e18c6` (Reels: type reel, shouldShareToFeed true)
+- TikTok @cekalatdulu: channel `6b1851f65ead0a865d5e1e90`
+- YouTube Melek Emas (@melekemasid): channel `6b1858075ead0a865d5ed633` (type short, categoryId 27, madeForKids false)
+- ElevenLabs model `eleven_v4`. Suara alat: Ucan `9xbpr4eAs6X2XRr5hfZ3`. Suara emas: Reyy `wMKUNhmaI6q0edIyjs4l`.
+- Video disimpan di repo ini, branch `videos`. Link untuk Buffer:
+  `https://raw.githubusercontent.com/ajiashidiq08-svg/konten-video/videos/<nama-file>.mp4`
+- Unduh audio ElevenLabs dari domain `elevenlabsusercontent.com` (sudah diizinkan).
+
+## Jadwal tayang (berdasarkan riset, ditinjau ulang tiap 2–3 minggu pakai insight akun)
+
+| Akun | Frekuensi | Hari | Jam WIB |
+|---|---|---|---|
+| IG Reels @cekalatdulu | 4x/minggu | Sen, Rab, Jum, Min | 19.00 |
+| TikTok @cekalatdulu | 4x/minggu (video sama dengan IG) | Sen, Rab, Jum, Min | 19.50 |
+| YouTube Shorts Melek Emas | 2x/minggu | Jum 16.00, Sab 17.00 | lihat kolom hari |
+
+Satu video alat dipakai untuk IG dan TikTok sekaligus. Total produksi: 4 video alat + 2 video emas per minggu.
+
+Kredit ElevenLabs paket gratis (10.000/bulan, ~1.200 per video dengan 2 versi suara) hanya cukup ~2 video bersuara per minggu.
+Selama masih gratis: 1 video alat + 1 video emas pakai voice over; sisanya versi "teks + efek suara" tanpa voice over.
+
+## Alur mingguan
+
+1. Ambil ide teratas `[ ]` dari `IDE-KONTEN.md`. Riset tren minggu ini dan tambah minimal 5 ide baru per akun.
+2. Tulis naskah gaya ngobrol santai. Struktur wajib: hook di detik 0 (tanpa logo), rasa penasaran di detik 3–6 yang baru dijawab di akhir, 3 poin, ringkasan, ajakan simpan & follow, logo di akhir.
+3. Voice over (kalau pakai): generate di ElevenLabs, unduh versi pertama, cari jeda dengan `ffmpeg silencedetect`, susun timing scene.
+4. Render dengan skrip di `tools/` (lihat `tools/v2.py` dan `tools/obeng.py` sebagai template; `tools/sfx.py` untuk efek suara). Ukuran 1080x1920, 30 fps.
+5. Kirim semua video + caption + jadwal ke Aji untuk approve. Jangan jadwalkan sebelum approve.
+6. Setelah approve: commit video ke branch `videos`, push, lalu buat postingan terjadwal di Buffer dengan link raw di atas.
+7. Tandai ide `[x]`, commit `IDE-KONTEN.md`.
+
+## Aturan konten
+
+- Fase sekarang: edukasi & perkenalan, kejar follower. Belum ada keranjang kuning / link produk sampai Aji bilang mulai affiliate.
+- Jangan pernah mengarang hasil uji produk atau angka. Klaim harus umum dan benar.
+- Konten emas: edukasi, bukan ajakan beli/jual, tidak ada janji untung, cantumkan disclaimer.
+- Tanpa backsound di IG/TikTok (keputusan Aji); voice over + efek suara saja.
+- Gaya visual: latar #141414, kuning #FFC400 (alat) / emas #F2C14E (emas), font Poppins, garis progres di atas.

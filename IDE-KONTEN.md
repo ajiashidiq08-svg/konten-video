@@ -1,0 +1,87 @@
+# Bank Ide Konten
+
+Aturan: setiap minggu ambil ide teratas yang statusnya `[ ]`, tandai `[x]` setelah tayang, dan tambah minimal 5 ide baru dari riset tren minggu itu. Stok ide tiap akun jangan sampai di bawah 20.
+
+Format tiap ide: judul | hook detik pertama | rasa penasaran yang dijawab di akhir.
+
+## @cekalatdulu (IG + TikTok) — seri edukasi alat & bahan
+
+Sudah tayang:
+- [x] Kenalan 3 jenis bor | Salah pilih bor, tembok yang rusak | Nomor 3 jangan dibeli cuma buat pasang rak
+- [x] Kenalan 3 jenis obeng | Sekrup sampe dol? | Nomor 3 sering dikira obeng plus
+
+Antrean:
+- [ ] 3 jenis mata bor (kayu, besi, beton) | Mata bor patah di tembok? | Bedanya kelihatan dari ujungnya
+- [ ] 3 jenis fisher/angkur dinding | Rak jatuh padahal udah dibor | Angkur nomor 3 buat beban paling berat
+- [ ] Paku biasa vs paku beton vs paku tembak | Paku bengkok terus? | Yang mana buat dinding bata
+- [ ] 3 jenis tang (kombinasi, lancip, potong) | Satu tang buat semua? Salah | Tang nomor 3 paling sering salah pakai
+- [ ] Kunci pas vs ring vs kunci inggris | Mur jadi bulat gara-gara ini | Kunci yang paling aman buat mur keras
+- [ ] Kunci L (hex) vs torx | Lubang segi enam atau bintang? | Ukuran kecil yang bikin baut rusak
+- [ ] 3 jenis lem (kayu, epoxy, pipa PVC) | Lem kuat tapi lepas lagi? | Lem nomor 3 bukan cuma nempel, tapi melebur
+- [ ] Silikon vs sealant akrilik | Kamar mandi berjamur di sambungan | Yang bisa dicat cuma satu
+- [ ] 3 jenis lakban (kertas, isolasi listrik, aluminium) | Jangan pakai lakban ini buat kabel | Lakban paling jarang dikenal
+- [ ] Meteran pita vs laser vs digital | Ngukur plafon tanpa tangga | Kapan meteran pita tetap juara
+- [ ] Waterpass gelembung vs laser | Rak miring padahal udah diukur | Cara baca gelembung yang benar
+- [ ] Angka grit amplas | Amplas angka besar = kasar? Kebalik | Urutan amplas biar hasil halus
+- [ ] 3 jenis mata gerinda (potong, asah, amplas) | Mata gerinda ini bahaya kalau salah pakai | Mata yang gak boleh buat motong
+- [ ] Bor obeng vs impact driver | Sekrup panjang susah masuk? | Alat nomor 2 yang bunyinya "tek-tek"
+- [ ] Tespen: cara pakai dan batasannya | Tespen nyala = aman? Belum tentu | Kesalahan yang bikin kesetrum
+- [ ] Kenapa colokan bisa meleleh | Colokan gosong di belakang lemari | Hitungan watt yang sering diabaikan
+- [ ] Kabel NYA vs NYM vs NYMHY | Kabel rumah jangan asal beli | Kabel mana buat di dalam tembok
+- [ ] Kenapa MCB sering turun | Listrik jepret tiap pakai setrika | Bukan selalu karena daya kurang
+- [ ] Lampu LED warm vs cool white (Kelvin) | Kamar kerasa kayak rumah sakit? | Angka Kelvin yang pas buat kamar tidur
+- [ ] Pipa PVC tipe AW vs D vs C | Pipa pecah padahal baru | Kode huruf di pipa artinya apa
+- [ ] Cara lilit seal tape yang benar | Kran bocor padahal udah dililit | Arah lilitan yang bikin beda
+- [ ] Cat tembok interior vs eksterior | Cat mengelupas di tembok luar | Kenapa gak bisa dituker
+- [ ] Plamir & cat dasar: perlu gak? | Cat belang padahal 3 lapis | Lapisan yang sering dilewatin
+- [ ] Kuas vs roll cat | Hasil cat ada garis-garis | Kapan wajib pakai kuas
+- [ ] Semen biasa vs mortar instan | Plesteran retak rambut | Kenapa mortar instan lebih rapi
+- [ ] Pasir pasang vs pasir beton | Beton rapuh padahal semennya banyak | Pasir yang bikin beda
+- [ ] Keramik vs granit tile | Lantai baru udah retak | Yang mana buat area basah
+- [ ] Kenapa nat keramik penting | Keramik "kembung" lepas sendiri | Celah kecil yang menyelamatkan lantai
+- [ ] Baut vs sekrup vs baut dinabolt | Beda baut dan sekrup itu apa sih? | Yang cuma bisa dipakai sama mur
+- [ ] Mur biasa vs mur nylon (lock nut) | Mur kendor sendiri kena getar | Cincin plastik di dalam mur buat apa
+- [ ] Ring plat vs ring per | Baut longgar terus | Ring yang bentuknya kepotong
+- [ ] 3 jenis engsel pintu | Pintu turun dan nyeret lantai | Engsel yang bisa disetel
+- [ ] 3 jenis palu (kambing, karet, konde) | Pakai palu besi ke keramik? | Palu yang gak mantul
+- [ ] Mata cutter & cara patahinnya | Cutter tumpul? Jangan dibuang | Garis di mata cutter buat apa
+- [ ] Gergaji kayu vs besi vs jigsaw | Motong pipa pakai gergaji kayu? | Angka TPI di mata gergaji
+- [ ] Tangga lipat: baca label beban | Tangga goyang pas naik | Angka yang wajib dicek sebelum beli
+- [ ] APD dasar (kacamata, sarung tangan, masker) | Kerja gerinda tanpa kacamata? | Kapan sarung tangan malah bahaya
+- [ ] Kenapa kabel roll panas kalau masih digulung | Kabel roll meleleh di gulungan | Aturan simpel buat alat watt besar
+- [ ] Steker biasa vs steker arde | Kesetrum pegang mesin cuci | Kaki ketiga di colokan buat apa
+- [ ] Multimeter: 3 fungsi dasar | Alat ini bisa cek baterai & kabel putus | Setelan yang bikin multimeter rusak
+- [ ] Solder: pilih watt yang pas | Timah gak nempel? | Ujung solder yang harus dibersihin
+- [ ] Rel gorden: jenis & beban | Gorden jatuh sama relnya | Angkur yang pas buat rel
+- [ ] Mitos atau fakta: WD-40 buat semua | Semprot ini ke gembok? | Kenapa bukan pelumas jangka panjang
+
+## Melek Emas (YouTube Shorts) — seri edukasi emas
+
+Sudah dijadwalkan:
+- [x] Kenapa harga emas naik turun | 4 penggerak, bukan feeling | Bonus: kurs rupiah
+
+Antrean:
+- [ ] Kenapa emas disebut Au | Huruf "Au" di logo kami artinya apa? | Kata Latin "aurum"
+- [ ] Emas fisik vs digital vs tabungan emas | Beli Rp10 juta, jual besok, sisa berapa? | Biaya yang paling sering dilupakan
+- [ ] Spread: kenapa harga beli dan jual beda | Beli hari ini, jual hari ini, rugi? | Cara baca harga buyback
+- [ ] 24K vs 22K vs 18K | Emas 18 karat itu emas berapa persen? | Kenapa perhiasan jarang 24K
+- [ ] Perhiasan vs logam mulia | Kalung emas buat investasi? | Ongkos bikin yang hilang saat dijual
+- [ ] Kenapa 1 gram lebih mahal per gram | Beli 1 gram atau 10 gram? | Ongkos cetak per keping
+- [ ] Sertifikat emas: kenapa penting | Emas tanpa sertifikat dihargai beda | Yang dicek waktu dijual
+- [ ] Buyback itu apa | Mau jual emas ke mana? | Harga yang dipakai toko
+- [ ] Troy ounce vs gram | Harga emas dunia per ounce, bukan gram | 1 troy ounce = 31,1 gram
+- [ ] XAU/USD artinya apa | Kode aneh di berita emas | Kenapa pakai dolar
+- [ ] Kenapa harga emas tiap toko beda | Cek 3 toko, harga beda semua | Komponen di balik harga
+- [ ] Cara simpan emas fisik | Simpan di lemari? Pikir lagi | Kesalahan yang bikin sertifikat rusak
+- [ ] Ciri umum emas palsu & cek di tempat resmi | Murah banget? Waspada | Satu-satunya cara cek yang pasti
+- [ ] Cara cek platform emas digital resmi | Aplikasi emas abal-abal | Izin yang wajib dicek
+- [ ] Gadai emas: cara kerjanya | Butuh dana cepat tanpa jual emas | Biaya yang dihitung per hari
+- [ ] Bank sentral kenapa borong emas | Negara juga nabung emas | Bedanya cadangan devisa dan emas
+- [ ] Emas dan inflasi | Uang Rp100 ribu 10 tahun lalu vs emas | Kenapa emas disebut "penjaga nilai"
+- [ ] Mitos: emas pasti naik? | Harga emas pernah turun bertahun-tahun | Kenapa tetap perlu paham risiko
+- [ ] Sejarah standar emas | Dulu uang bisa ditukar emas | Kapan itu berakhir
+- [ ] Emas dan perang/krisis | Kenapa emas naik saat berita buruk | "Aset aman" itu maksudnya apa
+- [ ] Nabung emas rutin (konsep) | Nabung emas Rp50 ribu bisa? | Kelebihan dan biayanya
+- [ ] Kesalahan pemula beli emas | Kesalahan nomor 1 bikin rugi sebelum mulai | Checklist sebelum beli
+- [ ] Pajak saat beli/jual emas (cek aturan terbaru) | Ada pajak di struk emasmu | Kapan bisa lebih murah
+- [ ] Dinar emas itu apa | Koin emas yang punya sejarah panjang | Bedanya dengan logam mulia biasa
