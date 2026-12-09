@@ -87,4 +87,4 @@ Antrean:
 - [ ] Dinar emas itu apa | Koin emas yang punya sejarah panjang | Bedanya dengan logam mulia biasa
 
 ## Ide dari komentar penonton
-- [ ] Ngebor bata ringan (hebel) jangan pakai mode hammer | "Bor tembok hebel malah jebol?" | open loop: fisher yang cocok buat hebel di akhir — sumber: komentar @bayou6858 di video bor
+- [ ] **PRIORITAS produksi Minggu 13 Des (Aji sudah setuju)** — Ngebor bata ringan (hebel) jangan pakai mode hammer | "Bor tembok hebel malah jebol?" | open loop: fisher yang cocok buat hebel di akhir — sumber: komentar @bayou6858 di video bor
