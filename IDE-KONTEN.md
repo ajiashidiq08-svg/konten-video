@@ -85,3 +85,6 @@ Antrean:
 - [ ] Kesalahan pemula beli emas | Kesalahan nomor 1 bikin rugi sebelum mulai | Checklist sebelum beli
 - [ ] Pajak saat beli/jual emas (cek aturan terbaru) | Ada pajak di struk emasmu | Kapan bisa lebih murah
 - [ ] Dinar emas itu apa | Koin emas yang punya sejarah panjang | Bedanya dengan logam mulia biasa
+
+## Ide dari komentar penonton
+- [ ] Ngebor bata ringan (hebel) jangan pakai mode hammer | "Bor tembok hebel malah jebol?" | open loop: fisher yang cocok buat hebel di akhir — sumber: komentar @bayou6858 di video bor
