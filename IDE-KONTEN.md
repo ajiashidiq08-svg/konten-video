@@ -87,4 +87,5 @@ Antrean:
 - [ ] Dinar emas itu apa | Koin emas yang punya sejarah panjang | Bedanya dengan logam mulia biasa
 
 ## Ide dari komentar penonton
+- [ ] Satu bor buat semua kerjaan rumah? (bor tembok + buka baut + kanopi) | "Cuma mau beli 1 bor, pilih yang mana?" | open loop: fitur yang wajib dicek di box-nya — sumber: DM @catatansiboi_
 - [ ] **PRIORITAS produksi Minggu 13 Des (Aji sudah setuju)** — Ngebor bata ringan (hebel) jangan pakai mode hammer | "Bor tembok hebel malah jebol?" | open loop: fisher yang cocok buat hebel di akhir — sumber: komentar @bayou6858 di video bor
