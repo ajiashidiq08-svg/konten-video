@@ -44,6 +44,10 @@ Paket gratis tidak punya lisensi komersial: sebelum akun dimonetisasi, pakai pak
 - Tanpa backsound di IG/TikTok (keputusan Aji); voice over + efek suara saja.
 - Gaya visual: latar #141414, kuning #FFC400 (alat) / emas #F2C14E (emas), font Poppins, garis progres di atas.
 
+## Belajar dari data
+- SEBELUM nulis script, baca PELAJARAN.md dan terapkan semua poin di "Pelajaran yang sudah terbukti".
+- Tiap video baru harus bisa dijelaskan: pelajaran mana yang diterapkan, dan hipotesis mana yang lagi dites.
+
 ## Prioritas
 - Ide bertanda **PRIORITAS** di IDE-KONTEN.md wajib masuk produksi minggu itu, sebelum ide lain.
 - Ide dari komentar penonton: sebut akun yang ngasih masukan di caption (ucapan terima kasih).
