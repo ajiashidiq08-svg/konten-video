@@ -23,5 +23,17 @@ TikTok: views 2–165 → belum didorong FYP. YouTube: baru mulai 11 Des.
 - TikTok seret: (a) akun baru, (b) upload via API kurang didorong, (c) caption/hashtag. Tes minggu depan: 1 video upload manual dari app vs 1 via Buffer, bandingkan views 24 jam.
 - Hook dengan angka ("3 dari 5 orang salah…") vs hook pertanyaan — belum ada data, jangan bikin angka palsu.
 
+## ATM (Amati, Tiru, Modifikasi) — riset kreator lain
+Aturan: tiru POLA (struktur hook, ritme, format), jangan tiru isi, kalimat, visual, atau merek orang lain. Selalu modifikasi ke gaya kita (animasi, latar gelap, kuning, voice Ucan, tanpa backsound).
+
+Pola yang ditemukan (11 Des, dari artikel riset hook; status: hipotesis, wajib dites):
+- **Hook "stop/jangan" > hook "cara".** Kreator berkebun ganti "cara menanam X" jadi "kesalahan yang mungkin lagi kamu lakuin" dan retensi 3 detik naik dari 43% ke 70%. → Tes: "Jangan pakai mode hammer di hebel" vs "Kenalan 3 jenis X".
+- **Frame pertama harus sedramatis kalimatnya.** Kreator DIY punya hook kuat tapi frame pertamanya kalem, retensi 3 detik cuma 45%. → Frame 0 = momen gagal (retak, patah, jatuh), bukan judul.
+- **Buang 1 detik pertama yang kosong.** Ada kasus retensi naik ke 88% setelah dipotong 1 detik. → Animasi langsung jalan di frame 0, VO mulai ≤0.2 detik.
+- **Shorts terbaik ditonton (gak di-swipe) 70–90% orang.** → Target "viewed vs swiped" YouTube ≥70%.
+
+Akun pembanding yang dipantau (isi tiap Minggu: nama akun, video terlaris, pola hook, durasi, apa yang kita ambil):
+- (belum ada — Aji boleh kirim link/screenshot akun yang dia lihat FYP)
+
 ## Log harian
 - 11 Des: IG bor 1211v / obeng 1568v / mata bor 1293v. TikTok 165 / 2 / 34. YT Emas 01 baru naik.
