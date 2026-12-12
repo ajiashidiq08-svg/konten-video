@@ -42,6 +42,10 @@ Paket gratis tidak punya lisensi komersial: sebelum akun dimonetisasi, pakai pak
 - Jangan pernah mengarang hasil uji produk atau angka. Klaim harus umum dan benar.
 - Konten emas: edukasi, bukan ajakan beli/jual, tidak ada janji untung, cantumkan disclaimer.
 - Tanpa backsound di IG/TikTok (keputusan Aji); voice over + efek suara saja.
+- Caption (keputusan Aji, 12 Des):
+  - Baris pertama = umpan biar orang mau nonton: masalah/rasa penasaran, JANGAN bocorin jawabannya (contoh pola: "Nomor 3 ini yang bikin tembok lu retak 😬 cek sebelum beli"). Jangan tulis daftar jawaban lengkap di caption.
+  - Hashtag campuran: 2–3 niche spesifik topik (mis. #matabor #alatbangunan #tukang) + 2–3 yang rame/FYP (mis. #fyp #fypシ #viral) + #cekalatdulu. Total 6–9.
+  - Tiap Minggu sebelum produksi: cek hashtag yang lagi naik di niche rumah/alat/DIY (mis. TikTok Creative Center). Pakai hanya yang memang terlihat naik di sumber; jangan ngarang.
 - Gaya visual: latar #141414, kuning #FFC400 (alat) / emas #F2C14E (emas), font Poppins, garis progres di atas.
 
 ## Belajar dari data

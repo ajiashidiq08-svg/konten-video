@@ -21,7 +21,7 @@ TikTok: views 2–359 (mata bor 359 = tertinggi, 12 Des), retensi ~30% → belum
 
 ## Hipotesis yang sedang dites
 - TikTok seret: (a) akun baru, (b) upload via API kurang didorong, (c) caption/hashtag. [12 Des] (b) MELEMAH: mata bor via Buffer tembus 359 views, tapi obeng via Buffer tetap 2 → jalur upload bukan satu-satunya sebab. Tes manual vs Buffer tetap jalan.
-- [12 Des] Caption TikTok mata bor (hook pertanyaan + 7 hashtag niche: #matabor #alatbangunan #tukang + #fyp) 359v vs obeng (5 hashtag umum) 2v. Dugaan: hashtag niche bantu TikTok nemu audiens. Baru 1 pasang data → tes: semua caption TikTok minggu depan pakai 2–3 hashtag niche alat spesifik.
+- [12 Des] Caption TikTok mata bor (hook pertanyaan + 7 hashtag niche: #matabor #alatbangunan #tukang + #fyp) 359v vs obeng (5 hashtag umum) 2v. Dugaan: hashtag niche bantu TikTok nemu audiens. Baru 1 pasang data → tes (sesuai arahan Aji 12 Des): caption minggu depan pakai campuran 2–3 hashtag niche + 2–3 hashtag rame/FYP, baris pertama caption = umpan penasaran tanpa bocorin jawaban. Bandingkan views 24 jam vs video lama.
 - [12 Des] Retensi TikTok (~30%) jauh di bawah IG (38–58%) untuk video yang sama. Dugaan: penonton TikTok lebih cepat swipe → hook 1 detik pertama harus lebih keras khusus TikTok.
 - Hook dengan angka ("3 dari 5 orang salah…") vs hook pertanyaan — belum ada data, jangan bikin angka palsu.
 
