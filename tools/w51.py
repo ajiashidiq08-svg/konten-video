@@ -31,7 +31,8 @@ def render_abs(scenes, end, out, bar_color, bg_hex, stills=False, prefix="s"):
 def mix_audio(silent, vo, sfx_wav, out):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", vo, "-i", sfx_wav,
         "-filter_complex",
-        "[1:a]aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=11[v];[2:a]volume=0.32[s];"
-        "[v][s]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.89,aresample=48000[a]",
+        # loudnorm outputs 192 kHz: resample back BEFORE amix, otherwise the VO tail gets cut
+        "[1:a]aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[v];[2:a]aresample=48000,volume=0.32[s];"
+        "[v][s]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.89[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ac", "1",
         "-shortest", "-movflags", "+faststart", out], check=True)

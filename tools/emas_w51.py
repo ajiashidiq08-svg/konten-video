@@ -107,12 +107,15 @@ def summary(top, big, rows, save_t, note=None):
         pill(d, bg, t, save_t, "SIMPAN VIDEO INI", W // 2, y_s + 30, 40, GOLD, "#111111")
     return draw
 
-def cta(extra=None):
+def cta(next_t=None, next_txt=None):
     def draw(d, bg, t):
         p = prog(t, 0.0, 0.5)
-        logo_emas(d, bg, 540, 640, 210 * ease_back(p), clamp(p * 2))
-        text_block(d, bg, t, 0.25, "Follow Melek Emas", 930, 70, WHITE, highlight={"MELEK", "EMAS"}, hcolor=GOLD)
-        text_block(d, bg, t, 0.45, "Edukasi emas, santai dan jujur", 1035, 44, GRAY, weight="Medium")
+        logo_emas(d, bg, 540, 620, 200 * ease_back(p), clamp(p * 2))
+        text_block(d, bg, t, 0.2, "Subscribe Melek Emas", 900, 70, WHITE, highlight={"MELEK", "EMAS"}, hcolor=GOLD)
+        text_block(d, bg, t, 0.45, "Biar gak ketinggalan info emas", 1000, 44, GRAY, weight="Medium")
+        if next_t is not None:
+            pill(d, bg, t, next_t, "VIDEO BERIKUTNYA", W // 2, 1150, 34, GOLD, "#111111")
+            text_block(d, bg, t, next_t + 0.15, next_txt, 1215, 54, WHITE, weight="Medium")
         text_block(d, bg, t, 0.6, DISC, 1420, 34, "#8A8A8A", weight="Regular")
     return draw
 
@@ -173,14 +176,14 @@ E2 = [
         [("Saldo dalam gram", "+", 26.48 - 24.72), ("Cetak fisik ada biayanya", "!", 28.96 - 24.72)])),
     ("e5", 31.6, e2_spread),
     ("e6", 45.0, summary("Sebelum mutusin, cek:", "HARGA BELI & BUYBACK",
-        [("Emas fisik", "Simpan sendiri", 0.15), ("Emas digital", "Cek izin", 0.4), ("Tabungan emas", "Biaya cetak", 0.65)], 47.4 - 45.0)),
-    ("e7", 48.2, cta()),
+        [("Emas fisik", "Simpan sendiri", 0.15), ("Emas digital", "Cek izin", 0.4), ("Tabungan emas", "Biaya cetak", 0.65)], 47.54 - 45.0)),
+    ("e7", 48.9, cta()),
 ]
-E2_END = 50.6
+E2_END = 53.5
 E2_SFX = [[0.0, "whoosh", 0.8], [0.8, "pop", 0.8], [1.2, "err", 0.8], [4.4, "pop", 0.8], [5.6, "alert", 1], [9.84, "ding", 0.8],
           [10.08, "pop", 1], [10.33, "pop", 1], [10.58, "pop", 1], [13.2, "ding", 0.8], [14.72, "pop", 1], [20.16, "ding", 0.8],
           [22.48, "pop", 1], [26.48, "ding", 0.8], [28.96, "pop", 1], [33.92, "ding", 0.8], [38.88, "pop", 1], [42.04, "pop", 1],
-          [42.7, "err", 0.9], [45.15, "pop", 1], [45.4, "pop", 1], [45.65, "pop", 1], [47.4, "ding", 0.8], [48.3, "ding", 0.6]]
+          [42.7, "err", 0.9], [45.15, "pop", 1], [45.4, "pop", 1], [45.65, "pop", 1], [47.54, "ding", 0.8], [49.0, "ding", 0.6]]
 
 # ======================= EMAS 03 =======================
 def a0_art(d, bg, t):
@@ -242,14 +245,14 @@ E3 = [
         [("Harga per troy ounce", "+", 25.44 - 21.0), ("1 troy oz ≈ 31,1 gram", "+", 27.12 - 21.0)])),
     ("a5", 29.5, a5_reveal),
     ("a6", 34.4, summary("Ringkasnya:", "EMAS = Au", [("Simbol kimia", "Au", 0.15), ("Nomor atom", "79", 0.4), ("Kode pasar", "XAU", 0.65),
-        ("Bahasa Latin", "Aurum", 0.9)], 37.12 - 34.4)),
-    ("a7", 38.0, cta()),
+        ("Bahasa Latin", "Aurum", 0.9)], 37.19 - 34.4)),
+    ("a7", 38.2, cta(41.92 - 38.2, "Emas 24K vs 22K vs 18K")),
 ]
-E3_END = 41.5
+E3_END = 47.6
 E3_SFX = [[0.0, "ding", 0.6], [2.56, "err", 0.8], [3.12, "err", 0.8], [3.9, "alert", 1], [8.56, "ding", 0.8], [10.88, "ding", 0.8],
           [14.48, "pop", 1], [16.24, "pop", 1], [17.88, "pop", 1], [23.76, "ding", 0.8], [25.44, "pop", 1], [27.12, "pop", 1],
           [32.56, "ding", 1], [33.6, "pop", 1], [34.55, "pop", 1], [34.8, "pop", 1], [35.05, "pop", 1], [35.3, "pop", 1],
-          [37.12, "ding", 0.8], [38.1, "ding", 0.6]]
+          [37.19, "ding", 0.8], [38.3, "ding", 0.6], [41.92, "pop", 1]]
 
 VIDS = {"emas2": (E2, E2_END, E2_SFX), "emas3": (E3, E3_END, E3_SFX)}
 
