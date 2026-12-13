@@ -58,7 +58,13 @@ Paket gratis tidak punya lisensi komersial: sebelum akun dimonetisasi, pakai pak
 
 ## Sistem Batch (biar penonton gak bosan)
 - **Batch 1: "Kenalan Alat"** (gaya sekarang: latar gelap, kuning #FFC400, 3 poin, kartu ringkasan, CTA "video berikutnya"). Target 30–50 video IG/TikTok.
-- Penghitung batch 1: 4 video (Alat 00 bor, 02 obeng, 03 mata bor, 04 fisher). Update angka ini tiap upload.
+- Penghitung batch 1: 7 video (Alat 00 bor, 02 obeng, 03 mata bor, 04 fisher, 05 paku, 06 bor hebel, 07 tang). Update angka ini tiap upload.
 - Di dalam batch tetap ada variasi kecil tiap minggu: ganti tipe hook (pertanyaan / salah kaprah / angka), urutan scene, ilustrasi hook baru, warna aksen per seri.
 - Saat batch 1 mencapai ±30 video, usulkan 2–3 gaya batch 2 ke Aji (contoh: "Mitos vs Fakta", "Salah vs Benar" split-screen, "Tebak Alatnya" kuis, palet warna baru). Ganti gaya hanya setelah Aji pilih.
 - Engine seri: tools/seri.py (builder umum) + tools/seri3.py (contoh pemakaian).
+
+## Selalu update & berkembang (arahan Aji, 13 Des)
+- Tiap minggu, di ketiga platform (IG, TikTok, YouTube), minimal 1 video per akun harus nyambung ke berita/tren minggu itu (harga emas terbaru, musim/cuaca, produk yang lagi rame, kejadian yang lagi dibahas). Cantumkan sumber + tanggal di caption kalau pakai angka.
+- Tiap minggu wajib ada minimal 1 hal baru yang dites (hook, gaya visual, format, CTA, jam, hashtag) dan dicatat di PELAJARAN.md sebagai hipotesis. Jangan ulang format yang sama persis terus-terusan.
+- Video Melek Emas ditutup ajakan subscribe + bocoran topik video berikutnya (sama seperti seri alat).
+- Laporan ke Aji tiap Minggu sebutkan: berita apa yang dipakai, dan apa yang baru/berkembang minggu ini.

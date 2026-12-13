@@ -13,8 +13,8 @@ Sudah tayang:
 Antrean:
 - [x] 3 jenis mata bor (kayu, besi, beton) | Mata bor patah di tembok? | Bedanya kelihatan dari ujungnya
 - [x] 3 jenis fisher/angkur dinding | Rak jatuh padahal udah dibor | Angkur nomor 3 buat beban paling berat
-- [ ] Paku biasa vs paku beton vs paku tembak | Paku bengkok terus? | Yang mana buat dinding bata
-- [ ] 3 jenis tang (kombinasi, lancip, potong) | Satu tang buat semua? Salah | Tang nomor 3 paling sering salah pakai
+- [x] Paku biasa vs paku beton vs paku tembak | Paku bengkok terus? | Yang mana buat dinding bata
+- [x] 3 jenis tang (kombinasi, lancip, potong) | Satu tang buat semua? Salah | Tang nomor 3 paling sering salah pakai
 - [ ] Kunci pas vs ring vs kunci inggris | Mur jadi bulat gara-gara ini | Kunci yang paling aman buat mur keras
 - [ ] Kunci L (hex) vs torx | Lubang segi enam atau bintang? | Ukuran kecil yang bikin baut rusak
 - [ ] 3 jenis lem (kayu, epoxy, pipa PVC) | Lem kuat tapi lepas lagi? | Lem nomor 3 bukan cuma nempel, tapi melebur
@@ -69,8 +69,8 @@ Sudah dijadwalkan:
 - [x] Kenapa harga emas naik turun | 4 penggerak, bukan feeling | Bonus: kurs rupiah
 
 Antrean:
-- [ ] Kenapa emas disebut Au | Huruf "Au" di logo kami artinya apa? | Kata Latin "aurum"
-- [ ] Emas fisik vs digital vs tabungan emas | Beli Rp10 juta, jual besok, sisa berapa? | Biaya yang paling sering dilupakan
+- [x] Kenapa emas disebut Au | Huruf "Au" di logo kami artinya apa? | Kata Latin "aurum"
+- [x] Emas fisik vs digital vs tabungan emas | Beli Rp10 juta, jual besok, sisa berapa? | Biaya yang paling sering dilupakan
 - [ ] Spread: kenapa harga beli dan jual beda | Beli hari ini, jual hari ini, rugi? | Cara baca harga buyback
 - [ ] 24K vs 22K vs 18K | Emas 18 karat itu emas berapa persen? | Kenapa perhiasan jarang 24K
 - [ ] Perhiasan vs logam mulia | Kalung emas buat investasi? | Ongkos bikin yang hilang saat dijual
@@ -104,4 +104,4 @@ Riset 13 Des (berita: Antam turun ke Rp2.485.000, buyback Rp2.195.000 per 11 Des
 
 ## Ide dari komentar penonton
 - [ ] Satu bor buat semua kerjaan rumah? (bor tembok + buka baut + kanopi) | "Cuma mau beli 1 bor, pilih yang mana?" | open loop: fitur yang wajib dicek di box-nya — sumber: DM @catatansiboi_
-- [ ] **PRIORITAS produksi Minggu 13 Des (Aji sudah setuju)** — Ngebor bata ringan (hebel) jangan pakai mode hammer | "Bor tembok hebel malah jebol?" | open loop: fisher yang cocok buat hebel di akhir — sumber: komentar @bayou6858 di video bor
+- [x] **PRIORITAS produksi Minggu 13 Des (Aji sudah setuju)** — Ngebor bata ringan (hebel) jangan pakai mode hammer | "Bor tembok hebel malah jebol?" | open loop: fisher yang cocok buat hebel di akhir — sumber: komentar @bayou6858 di video bor
