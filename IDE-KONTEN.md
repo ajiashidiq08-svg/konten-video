@@ -55,6 +55,14 @@ Antrean:
 - [x] Rel gorden: jenis & beban | Gorden jatuh sama relnya | Angkur yang pas buat rel
 - [ ] Mitos atau fakta: WD-40 buat semua | Semprot ini ke gembok? | Kenapa bukan pelumas jangka panjang
 
+Riset 13 Des (musim hujan: Kontan 8 Des, permintaan bahan renovasi atap naik; produk alat/rumah yang lagi laku di TikTok Shop ID: findniche dataset 1 Des — konektor kabel cepat, kabel ties, klem selang, knee PVC, gasket cair, kabel protektor, lampu solar):
+- [ ] Atap bocor padahal genteng baru | "Genteng baru, kok masih netes?" | Titik bocor yang sering kelewat: talang & sambungan nok
+- [ ] Konektor kabel cepat vs lilit + isolasi | Sambungan kabel cuma dililit? | Kenapa sambungan longgar bisa panas
+- [ ] Klem selang: jenis & cara pasang | Selang mesin cuci copot tiap dipakai? | Posisi klem yang bikin gak bocor
+- [ ] Knee PVC 90° vs 45° vs tee | Air mampet di belokan pipa? | Kenapa belokan 45° lebih lancar
+- [ ] Kabel ties: jenis & salah pakai | Kabel ties buat gantung barang berat? | Arti angka di bungkusnya
+- [ ] Lampu taman tenaga surya: cara kerja & batasan | Lampu solar redup pas musim hujan? | Kenapa panelnya butuh matahari langsung
+
 ## Melek Emas (YouTube Shorts) — seri edukasi emas
 
 Sudah dijadwalkan:
@@ -85,6 +93,14 @@ Antrean:
 - [ ] Kesalahan pemula beli emas | Kesalahan nomor 1 bikin rugi sebelum mulai | Checklist sebelum beli
 - [ ] Pajak saat beli/jual emas (cek aturan terbaru) | Ada pajak di struk emasmu | Kapan bisa lebih murah
 - [ ] Dinar emas itu apa | Koin emas yang punya sejarah panjang | Bedanya dengan logam mulia biasa
+
+Riset 13 Des (berita: Antam turun ke Rp2.485.000, buyback Rp2.195.000 per 11 Des — Kontan/afu.id; "pekan The Fed" — Bloomberg Technoz 7 Des; Bappebti: emas digital wajib didukung emas fisik; OJK: bullion bank & aturan ETF emas):
+- [ ] Harga turun Rp45 ribu, buyback turun Rp80 ribu? | Kenapa buyback bisa turun lebih dalam | Spread bisa melebar saat harga gerak
+- [ ] Rapat The Fed & harga emas | Rapat di Amerika, harga emas di sini gerak | Hubungan suku bunga AS dan emas
+- [ ] Emas digital: barangnya ada gak? | Emas di aplikasi beneran ada fisiknya? | Aturan Bappebti: wajib didukung emas fisik
+- [ ] Bullion bank itu apa | Bank khusus emas? Ada | Bedanya dengan toko emas & cara cek izin OJK
+- [ ] ETF emas (konsep) | Punya emas lewat bursa saham? | Bedanya dengan emas fisik dan tabungan emas
+- [ ] Harga Antam di butik vs di Pegadaian beda | Hari sama, merek sama, harga beda? | Contoh 11 Des: Rp2.485.000 vs Rp2.568.000 — kenapa
 
 ## Ide dari komentar penonton
 - [ ] Satu bor buat semua kerjaan rumah? (bor tembok + buka baut + kanopi) | "Cuma mau beli 1 bor, pilih yang mana?" | open loop: fitur yang wajib dicek di box-nya — sumber: DM @catatansiboi_
