@@ -11,7 +11,7 @@ Update: harian (catatan singkat), mingguan (tiap Minggu), bulanan (tanggal 1).
 | Save rate (save ÷ reach) | 0.4–1.1% | 1.5%+ |
 | Share | 0–3 | 5+ |
 
-TikTok: views 2–359 (mata bor 359 = tertinggi, 12 Des), retensi ~30% → belum konsisten didorong FYP. YouTube: Emas 01 tayang 11 Des, per 13 Des baru 4 views, 1 like (durasi 53 dtk).
+TikTok: views 2–360 (mata bor 360 = tertinggi), retensi 30–36% → belum konsisten didorong FYP. YouTube: Emas 01 tayang 11 Des, per 14 Des baru 4 views, 1 like (durasi 53 dtk).
 
 ## Pelajaran yang sudah terbukti
 1. **[11 Des] Hook "masalah yang kelihatan" menang.** Bor (tembok rusak) retensi 58%, save 12. Mata Bor (bor patah, teks 2 baris + sub) retensi cuma 38%. → 3 detik pertama: langsung kejadian gagal, teks maks 3 kata, tanpa jeda.
@@ -26,10 +26,11 @@ TikTok: views 2–359 (mata bor 359 = tertinggi, 12 Des), retensi ~30% → belum
 - TikTok seret: (a) akun baru, (b) upload via API kurang didorong, (c) caption/hashtag. [12 Des] (b) MELEMAH: mata bor via Buffer tembus 359 views, tapi obeng via Buffer tetap 2 → jalur upload bukan satu-satunya sebab. Tes manual vs Buffer tetap jalan.
 - [12 Des] Caption TikTok mata bor (hook pertanyaan + 7 hashtag niche: #matabor #alatbangunan #tukang + #fyp) 359v vs obeng (5 hashtag umum) 2v. Dugaan: hashtag niche bantu TikTok nemu audiens. Baru 1 pasang data → tes (sesuai arahan Aji 12 Des): caption minggu depan pakai campuran 2–3 hashtag niche + 2–3 hashtag rame/FYP, baris pertama caption = umpan penasaran tanpa bocorin jawaban. Bandingkan views 24 jam vs video lama.
 - [12 Des] Retensi TikTok (~30%) jauh di bawah IG (38–58%) untuk video yang sama. Dugaan: penonton TikTok lebih cepat swipe → hook 1 detik pertama harus lebih keras khusus TikTok.
-- [13 Des] TikTok mata bor: 359 views tapi reach cuma 67 orang (±5x views per orang). Dugaan: banyak ditonton ulang/loop, ATAU angka Buffer belum sinkron. Cek lagi besok; kalau tetap, ending yang nyambung ke awal (loop) layak dites sengaja.
+- ~~[13 Des] TikTok mata bor reach 67 vs 359 views = ditonton ulang?~~ [14 Des] DIBANTAH: reach sekarang 359 (= views), jadi cuma angka Buffer telat sinkron. Bukan bukti loop. (Tes loop tetap jalan dari riset ATM, bukan dari data ini.)
 - [13 Des] TikTok obeng praktis gak didistribusi (2 views, reach 1) padahal video sama dengan IG 1.5k. Satu-satunya beda jelas: caption tanpa hashtag niche/#fyp. Fisher (tayang 13 Des 19.50, caption niche + #fyp) jadi pembanding berikutnya.
 - [13 Des] Shorts emas 53 dtk dapat 4 views. Dugaan: kepanjangan + 4 topik sekaligus. Tes: Emas berikutnya ≤35 dtk, 1 topik, hook pertanyaan.
 - [13 Des] Semua video alat tayang jam sama (IG 19.00, TikTok 19.50) → efek jam posting belum bisa dinilai. Belum diubah dulu sampai ada 6+ video.
+- [14 Des] Avg watch IG kebelah dua: bor 23.9 dtk & obeng 21.5 dtk vs mata bor 13.1 & fisher 12.4 dtk. Mata bor & fisher sama-sama buka pakai kalimat tanya "X patah/jatuh padahal…?" lalu langsung daftar 3 jenis. Dugaan: penonton cabut di ±12 dtk (pas masuk daftar) karena open loop "nomor 3" kurang kerasa. Fisher baru ±7 jam data (446v, ret 32%) → cek lagi 15 Des sebelum dijadikan pelajaran.
 - Hook dengan angka ("3 dari 5 orang salah…") vs hook pertanyaan — belum ada data, jangan bikin angka palsu.
 
 ## ATM (Amati, Tiru, Modifikasi) — riset kreator lain
@@ -57,6 +58,7 @@ Akun pembanding yang dipantau (isi tiap Minggu: nama akun, video terlaris, pola 
 - 11 Des: IG bor 1211v / obeng 1568v / mata bor 1293v. TikTok 165 / 2 / 34. YT Emas 01 baru naik.
 - 12 Des: IG bor 1213v (ret 58%, save 1.1%) / obeng 1569v (54%, 0.4%) / mata bor 1308v (+15, 38%, 0.8%). TikTok mata bor 34→359v (12 like, ret 30%), bor 165, obeng 2. YT Emas 01 masih 0 (metrik Buffer telat). IG nyaris flat = snapshot Buffer belum update.
 - 13 Des: IG bor 1214v (+1, ret 58%, save 1.1%, 3 share, 2 komen) / obeng 1569v (+0, 54%, 0.4%) / mata bor 1313v (+5, 38%, 0.8%, 38 like). TikTok semua flat (mata bor 359, reach 67; bor 165; obeng 2). YT Emas 01 0→4v, 1 like. Metrik Buffer terakhir update 12 Des sore → angka masih telat. Fisher tayang malam ini.
+- 14 Des: IG fisher 446v (±7 jam data, ret 32% = terendah, save 1.0%, 2 share, 5 like). IG bor 1216 (+2) / obeng 1570 (+1) / mata bor 1316 (+3), retensi & save sama. TikTok fisher 11v (data baru 1 jam setelah tayang), mata bor 360 (+1, reach 67→359 → kemarin cuma telat sinkron), bor 165, obeng 2. YT Emas 01 tetap 4v. Metrik Buffer terakhir: IG 14 Des 02.00 WIB, TikTok 13 Des 20.57 WIB.
 
 ## Laporan mingguan
 ### Minggu 8–13 Des
