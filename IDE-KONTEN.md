@@ -63,6 +63,14 @@ Riset 13 Des (musim hujan: Kontan 8 Des, permintaan bahan renovasi atap naik; pr
 - [ ] Kabel ties: jenis & salah pakai | Kabel ties buat gantung barang berat? | Arti angka di bungkusnya
 - [ ] Lampu taman tenaga surya: cara kerja & batasan | Lampu solar redup pas musim hujan? | Kenapa panelnya butuh matahari langsung
 
+Riset 20 Des (BMKG 17 Des: waspada hujan lebat jelang Nataru, prakiraan 18–24 Des; imbauan PLN di RM.id 12 Des: MCB, kabel putus, cek instalasi setelah banjir):
+- [ ] Listrik pas air masuk rumah: 3 langkah PLN | "Jangan colok dulu!" | Nomor 3: pas air surut jangan langsung nyalain (dipakai produksi 20 Des)
+- [ ] Kabel listrik putus/menjuntai pas hujan | "Kabel jatuh depan rumah, pegang?" | Lapor ke mana (123 / PLN Mobile) dan kenapa jangan disingkirin sendiri
+- [ ] Talang air mampet & luber | "Air hujan tumpah dari talang?" | Titik sumbatan yang paling sering: sambungan ke pipa tegak
+- [ ] Rembesan dinding pas musim hujan | "Dinding lembap & catnya menggelembung" | Cat anti bocor gak mempan kalau sumber airnya dari sini
+- [ ] Colokan bertumpuk pas pasang lampu hias Nataru | "Satu stopkontak buat semua lampu?" | Cara hitung total watt sebelum nyolok
+- [ ] Lampu emergency & senter pas mati listrik | "Mati lampu, senter malah gak nyala" | Baterai bocor di dalam senter yang lama disimpan
+
 ## Melek Emas (YouTube Shorts) — seri edukasi emas
 
 Sudah dijadwalkan:
@@ -101,6 +109,14 @@ Riset 13 Des (berita: Antam turun ke Rp2.485.000, buyback Rp2.195.000 per 11 Des
 - [ ] Bullion bank itu apa | Bank khusus emas? Ada | Bedanya dengan toko emas & cara cek izin OJK
 - [ ] ETF emas (konsep) | Punya emas lewat bursa saham? | Bedanya dengan emas fisik dan tabungan emas
 - [ ] Harga Antam di butik vs di Pegadaian beda | Hari sama, merek sama, harga beda? | Contoh 11 Des: Rp2.485.000 vs Rp2.568.000 — kenapa
+
+Riset 20 Des (Antam 20 Des Rp2.458.000, buyback Rp2.187.000, selisih Rp271.000, harga diam karena pasar dunia libur akhir pekan — Industry.co.id; The Fed naik 25 bps ke 4%–4,25%, dolar menguat ±5% sejak Sept — Bisnis.com 10 Des):
+- [ ] Kenapa harga emas Antam diam di akhir pekan | "Sabtu-Minggu harga emas gak gerak?" | Pasar emas dunia libur, harga Jumat jadi patokan
+- [ ] Dolar menguat, emas tertekan: kenapa? | "Dolar naik, emas turun, kebetulan?" | Emas dunia dihargai dalam dolar
+- [ ] Emas vs deposito (konsep, bukan rekomendasi) | "Emas gak kasih bunga, terus kenapa orang simpan?" | Bedanya fungsi: penjaga nilai vs bunga
+- [ ] Angka 750, 916, 999 di perhiasan | "Ada angka kecil di cincin lu?" | Itu kadar per seribu: 750 = 18K
+- [ ] Perhiasan kadar rendah (9K/375) | "Kalung murah, emasnya berapa persen?" | 375 artinya cuma 37,5% emas
+- [ ] "Emas anjlok Rp15 ribu" itu berapa persen? | Judul berita bikin panik | Cara baca perubahan harga dalam persen
 
 ## Ide dari komentar penonton
 - [ ] Satu bor buat semua kerjaan rumah? (bor tembok + buka baut + kanopi) | "Cuma mau beli 1 bor, pilih yang mana?" | open loop: fitur yang wajib dicek di box-nya — sumber: DM @catatansiboi_
