@@ -71,6 +71,14 @@ Riset 20 Des (BMKG 17 Des: waspada hujan lebat jelang Nataru, prakiraan 18–24 
 - [ ] Colokan bertumpuk pas pasang lampu hias Nataru | "Satu stopkontak buat semua lampu?" | Cara hitung total watt sebelum nyolok
 - [ ] Lampu emergency & senter pas mati listrik | "Mati lampu, senter malah gak nyala" | Baterai bocor di dalam senter yang lama disimpan
 
+Riset 27 Des (BMKG siaran pers 21 Des 2026: waspada hujan lebat–ekstrem, genangan, pohon tumbang & rob selama libur Nataru; PLN di RM.id 12 Des: jangan sentuh kabel putus/pohon kena kabel, jaga jarak kabel saat renovasi/pakai tangga; ATM Fix This House "How To Fix…" & Returbe musiman):
+- [ ] Pohon tumbang kena kabel listrik | "Pohon nimpa kabel, singkirin sendiri?" | Kenapa wajib nunggu petugas (PLN 123 / PLN Mobile)
+- [ ] Tangga & galah dekat kabel listrik | "Benerin talang pakai tangga aluminium?" | Kenapa jarak dari kabel lebih penting dari tangganya
+- [ ] Fisher longgar/muter: benerin tanpa bor lubang baru (format fix) | "Fisher muter terus? Jangan bor lubang baru dulu" | Cara benerin lubang yang udah kegedean
+- [ ] Elektronik habis kerendam banjir | "Udah kering, colok aja?" | Kenapa harus dicek teknisi dulu walau kelihatan kering
+- [ ] Genset pas mati lampu: taruh di mana? | "Genset nyala di garasi tertutup?" | Bahaya gas buang yang gak kelihatan dan gak berbau
+- [ ] Stopkontak rendah di rumah rawan genangan | "Colokan lu sejajar lantai?" | Kenapa di daerah rawan banjir stopkontak sebaiknya lebih tinggi
+
 ## Melek Emas (YouTube Shorts) — seri edukasi emas
 
 Sudah dijadwalkan:
@@ -117,6 +125,14 @@ Riset 20 Des (Antam 20 Des Rp2.458.000, buyback Rp2.187.000, selisih Rp271.000, 
 - [ ] Angka 750, 916, 999 di perhiasan | "Ada angka kecil di cincin lu?" | Itu kadar per seribu: 750 = 18K
 - [ ] Perhiasan kadar rendah (9K/375) | "Kalung murah, emasnya berapa persen?" | 375 artinya cuma 37,5% emas
 - [ ] "Emas anjlok Rp15 ribu" itu berapa persen? | Judul berita bikin panik | Cara baca perubahan harga dalam persen
+
+Riset 27 Des (CNBC Indonesia 24 Des 2026: emas dunia US$3.623/oz per 23 Des, -16,03% sejak awal 2026, ±35% di bawah rekor Januari, penyebab yield AS >5% & DXY 106; Sindonews 23 Des: "anjlok 30%" dari penutupan tertinggi US$5.354 pada 29 Jan 2026; Kontan 26 Des: Antam 25 Des Rp2.442.000, buyback Rp2.172.000, selisih Rp270.000; CNBC 25 Des: PPh 22 beli 0,25% NPWP / 0,5% tanpa, buyback >Rp10 juta 1,5% / 3%):
+- [ ] "Turun 16%" vs "anjlok 30%": kok beda? | "Berita satu bilang 16%, satunya 30%" | Dihitung dari awal tahun vs dari puncak
+- [ ] Jual emas di atas Rp10 juta kena pajak? | "Jual emas, kok uangnya kepotong?" | PPh buyback 1,5% (NPWP) vs 3% (tanpa NPWP), cek aturan terbaru
+- [ ] Yield obligasi AS itu apa | "Yield 5%, kok emas ikut turun?" | Biaya peluang megang emas
+- [ ] DXY / indeks dolar | "Dolar menguat itu diukur pakai apa?" | Indeks dolar terhadap 6 mata uang
+- [ ] Mitos: harga turun = pasti waktunya beli? | "Emas turun, langsung borong?" | Gak ada yang tau titik terendah; pahami tujuan & spread dulu (edukasi, bukan saran)
+- [ ] Harga emas di hari libur | "Tanggal merah, harga emas gerak gak?" | Cek jam & tanggal update di sumber resmi
 
 ## Ide dari komentar penonton
 - [ ] Satu bor buat semua kerjaan rumah? (bor tembok + buka baut + kanopi) | "Cuma mau beli 1 bor, pilih yang mana?" | open loop: fitur yang wajib dicek di box-nya — sumber: DM @catatansiboi_
